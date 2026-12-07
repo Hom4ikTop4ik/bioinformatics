@@ -1,0 +1,13 @@
+
+MIPKLLSLLCFRLCVGQGDTRGDGSLPKPSLSAWPSSVVPANSNVTLRCWTPARGVSFVLRKGGIILESPKPLDSTEGAAEFHLNNLKVRNAGEYTCEYY
+
+ESMFold
+
+RoseTTAFold2
+
+jCE (в списке Alignment Method)
+
+https://www.rcsb.org/alignment
+
+Мартынов Богдан Алексеевич
+
